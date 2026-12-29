@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="59" role="img" aria-labelledby="title">
+  <title id="title">Live Polls — Run two polls with one QR code.</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 13px; }
+    .name { fill: #d6d7d9; font-weight: 500; }
+    .detail { fill: #a6a9af; }
+    .stacked { display: none; }
+    @media (max-width: 495px) {
+      .wide { display: none; }
+      .stacked { display: inline; }
+    }
+    @media (max-width: 253px) { .detail { font-size: 12px; } }
+  </style>
+  <rect width="100%" height="100%" fill="#101215"/>
+  <g class="wide">
+    <text class="name" x="4%" y="27">Live Polls</text>
+    <text class="detail" x="30%" y="27">Run two polls with one QR code.</text>
+  </g>
+  <g class="stacked">
+    <text class="name" x="4%" y="17">Live Polls</text>
+    <text class="detail" x="4%" y="35">Run two polls with one QR code.</text>
+  </g>
+</svg>
