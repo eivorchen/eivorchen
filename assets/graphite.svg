@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="168" role="img" aria-labelledby="title">
+  <title id="title">eivorchen</title>
+  <style>
+    text { font: 44px Georgia, "Times New Roman", serif; letter-spacing: -.027em; }
+    @media (max-width: 680px) { text { font-size: 38px; } }
+    @media (max-width: 530px) { text { font-size: 32px; } }
+    @media (max-width: 395px) { text { font-size: 26px; } }
+  </style>
+  <svg viewBox="0 0 1200 368" preserveAspectRatio="none" x="0" y="0" width="100%" height="100%">
+    <defs>
+      <radialGradient id="es-rock" cx=".73" cy="-.55" r="1.31">
+        <stop stop-color="#434546"/><stop offset=".59" stop-color="#1d1e20"/><stop offset="1" stop-color="#101113"/>
+      </radialGradient>
+      <linearGradient id="es-face" gradientUnits="userSpaceOnUse" x1="650" y1="355" x2="1025" y2="-120">
+        <stop stop-color="#0e0f11"/><stop offset=".38" stop-color="#222325"/><stop offset=".82" stop-color="#535556"/><stop offset="1" stop-color="#68696a"/>
+      </linearGradient>
+      <linearGradient id="es-seam">
+        <stop stop-color="#e1e1d8" stop-opacity=".32"/><stop offset=".018" stop-color="#b2b4b0" stop-opacity=".15"/>
+        <stop offset=".53" stop-color="#8f918e" stop-opacity=".07"/><stop offset="1" stop-color="#000" stop-opacity=".45"/>
+      </linearGradient>
+      <linearGradient id="es-shadow">
+        <stop stop-color="#101012" stop-opacity=".04"/><stop offset=".83" stop-color="#0b0c0d" stop-opacity=".62"/><stop offset="1" stop-color="#070809" stop-opacity=".84"/>
+      </linearGradient>
+      <linearGradient id="es-fall" x2="0" y2="1">
+        <stop stop-color="#101012" stop-opacity="0"/><stop offset=".5" stop-color="#101113" stop-opacity=".08"/><stop offset="1" stop-color="#08090a" stop-opacity=".83"/>
+      </linearGradient>
+      <filter id="es-fiber" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency=".59" numOctaves="3" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+    </defs>
+    <path fill="url(#es-rock)" d="M0 0H1200V368H0Z"/>
+    <g opacity=".78">
+      <path d="M990 0H1200V368H553Z" fill="url(#es-face)"/>
+      <g transform="matrix(1 0 -1.1875 1 990 0)">
+        <path fill="url(#es-shadow)" d="M-222 0H0V368H-222Z"/>
+        <path fill="url(#es-seam)" d="M0 0H108V368H0Z"/>
+        <path fill="url(#es-seam)" d="M108 0H202V368H108Z"/>
+        <path fill="url(#es-seam)" d="M202 0H284V368H202Z"/>
+        <path fill="url(#es-seam)" d="M284 0H355V368H284Z"/>
+        <path fill="url(#es-seam)" d="M355 0H417V368H355Z"/>
+        <path fill="url(#es-seam)" d="M417 0H470V368H417Z"/>
+        <path fill="url(#es-seam)" d="M470 0H517V368H470Z"/>
+        <path fill="url(#es-seam)" d="M517 0H558V368H517Z"/>
+        <path fill="url(#es-seam)" d="M558 0H594V368H558Z"/>
+        <path fill="url(#es-seam)" d="M594 0H669V368H594Z"/>
+      </g>
+    </g>
+    <path fill="url(#es-fall)" d="M0 0H1200V368H0Z"/>
+    <path fill="#888" filter="url(#es-fiber)" opacity=".105" d="M0 0H1200V368H0Z"/>
+  </svg>
+  <text x="6%" y="50%" dy=".30em" fill="#dfdeda">eivorchen</text>
+</svg>
